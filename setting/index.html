@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Setting</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="/style.css">
+    <link rel="manifest" href="/manifest.json">
+</head>
+<body>
+    <div class="app">
+        <div class="screen">
+            <header class="topBar">
+                <h2>Setting</h2>
+                <button onclick="window.history.back()">Back</button>
+            </header>
+            <main class="content" id="content">
+                <div class="theme">
+                    <div>
+                        <h2>Theme</h2>
+                    </div>
+                    <div class="btns">
+                        <button id="btnLight">Light</button>
+                        <button id="btnDark">Dark</button>
+                        <button id="btnSystem">System</button>
+                    </div>
+                </div>
+
+                <div class="category">
+                    <div>
+                        <h2>Category Preference</h2>
+                    </div>
+                    <div class="categories"  id="categories">
+
+                    </div>
+                </div>
+            </main>
+            <nav class="navBar">
+                <a href="/home/index.html">Home</a>
+                <a href="/discover/index.html">Discover</a>
+                <a href="/bookmark/index.html">Bookmark</a>
+                <a class="active" href="/setting/index.html">Settings</a>
+            </nav>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>

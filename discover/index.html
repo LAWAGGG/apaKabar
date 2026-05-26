@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="/style.css">
+    <link rel="manifest" href="/manifest.json">
+</head>
+
+<body>
+    <div class="app">
+        <div class="screen">
+            <header class="topBar">
+                <h2>Discover</h2>
+                <button onclick="window.history.back()">Back</button>
+            </header>
+            <main class="content" id="content">
+                <input type="text" id="inputSearch" placeholder="Search Article">
+                <select id="selectCategory">
+                    <option value="">Select Category</option>
+                </select>
+
+                <div id="cards">
+
+                </div>
+            </main>
+            <nav class="navBar">
+                <a href="/home/index.html">Home</a>
+                <a class="active" href="/discover/index.html">Discover</a>
+                <a href="/bookmark/index.html">Bookmark</a>
+                <a href="/setting/index.html">Settings</a>
+            </nav>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+
+</html>

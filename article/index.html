@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Article</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="/style.css">
+    <link rel="manifest" href="/manifest.json">
+</head>
+
+<body>
+    <div class="app">
+        <div class="screen">
+            <header class="topBar">
+                <h2>Article</h2>
+                <button onclick="window.history.back()">Back</button>
+            </header>
+            <main class="content">
+                <button id="btnBookmark">Bookmark</button>
+                <h2 id="title">Title</h2>
+                <p id="category">category</p>
+                <img id="articleImage" class="articleImage" alt="">
+                <h2 id="author">Hahay</h2>
+                <p id="date">date</p>
+                <p>visited count : <span id="visitedCount">1</span></p>
+                <p id="bodyContent">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Magnam culpa porro maiores
+                    consequatur, corrupti ex ab ullam error quasi tempora iure voluptatibus unde. Eos quia dolor
+                    officiis ea minus molestias!</p>
+                <div id="tags">
+                    <h2>tags</h2>
+
+                </div>
+
+                <h2>Related Posts</h2>
+                <div id="relatedPosts">
+
+                </div>
+            </main>
+
+
+            <nav class="navBar">
+                <a href="/home/index.html">Home</a>
+                <a href="/discover/index.html">Discover</a>
+                <a href="/bookmark/index.html">Bookmark</a>
+                <a href="/setting/index.html">Settings</a>
+            </nav>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+
+</html>
